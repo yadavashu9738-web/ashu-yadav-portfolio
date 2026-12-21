@@ -36,7 +36,8 @@ h2{font-size:clamp(30px,5vw,40px);line-height:1.15;margin-bottom:8px}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 figure{background:#fff;border:1px solid #e2e6ee;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(20,24,31,.05)}
 figure img,figure video{width:100%;display:block;background:#000}
-.gallery img{aspect-ratio:16/9;object-fit:cover}
+.gallery figure{display:flex;flex-direction:column}
+.gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:center;background:#0f1115}
 figcaption{padding:12px 14px;font-weight:bold}
 figcaption small{display:block;color:#5b6575;font-weight:normal;margin-top:2px}
 .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
